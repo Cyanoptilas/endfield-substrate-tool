@@ -76,5 +76,8 @@
   { "id": "w075", "name": "悠久の継承",             "category": "大剣",     "rarity": 6, "baseEffect": "intel_up",    "additionalEffect": "cold_dmg",     "skillEffect": "efficiency" },
   { "id": "w076", "name": "問月",                   "category": "片手剣",   "rarity": 6, "baseEffect": "will_up",     "additionalEffect": "atk_up",       "skillEffect": "enchantment" },
   { "id": "w077", "name": "複合工業",               "category": "片手剣",   "rarity": 6, "baseEffect": "will_up",     "additionalEffect": "elec_dmg",     "skillEffect": "eruption" },
-  { "id": "w078", "name": "スイーツタイム",         "category": "片手剣",   "rarity": 5, "baseEffect": "strength_up", "additionalEffect": "heal_eff",     "skillEffect": "healing" }
+  { "id": "w078", "name": "スイーツタイム",         "category": "片手剣",   "rarity": 5, "baseEffect": "strength_up", "additionalEffect": "heal_eff",     "skillEffect": "healing" },
+  { "id": "w079", "name": "スウィートディール",     "category": "長柄武器", "rarity": 6, "baseEffect": "strength_up", "additionalEffect": "nature_dmg",   "skillEffect": "circulation" },
+  { "id": "w080", "name": "アサルトメテオ",         "category": "長柄武器", "rarity": 6, "baseEffect": "strength_up", "additionalEffect": "finisher_eff", "skillEffect": "eruption" },
+  { "id": "w081", "name": "ライジングスター",       "category": "拳銃",     "rarity": 5, "baseEffect": "strength_up", "additionalEffect": "finisher_eff", "skillEffect": "assault" }
 ]
